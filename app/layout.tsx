@@ -1,5 +1,6 @@
 import './globals.css'
 import type { Metadata } from 'next'
+import TopNav from '@/components/top-nav'
 
 export const metadata: Metadata = {
   title: 'Electricity Theft Detection System - PSPCL',
@@ -13,7 +14,10 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en">
-      <body>{children}</body>
+      <body>
+        <TopNav />
+        {children}
+      </body>
     </html>
   )
 }

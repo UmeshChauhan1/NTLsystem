@@ -8,7 +8,7 @@ cd electricity-theft-system
 git init
 git add .
 git commit -m "Initial commit"
-git remote add origin https://github.com/YOUR_USERNAME/YOUR_REPO.git
+git remote add origin https://github.com/UmeshChauhan1/electricity-theft-system.git
 git push -u origin main
 ```
 
@@ -28,11 +28,11 @@ git push -u origin main
 In Vercel Dashboard → Settings → Environment Variables, add:
 
 ```
-JWT_SECRET=your-super-secret-key-change-this
+JWT_SECRET=a02435d3ef0c9k88digyfb
 SMTP_HOST=smtp.gmail.com
 SMTP_PORT=587
-SMTP_USER=your-email@gmail.com
-SMTP_PASSWORD=your-app-password
+SMTP_USER=umeshc17122@gmail.com
+SMTP_PASSWORD=9k88@DIGY
 SMTP_FROM=PSPCL <noreply@pspcl.gov.in>
 ```
 
